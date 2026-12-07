@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Storefront architecture
+- Use native TanStack leaf routes and a shared root storefront shell; this preserves direct page URLs and navigation.
+- Keep the attached archive's services outside this frontend-only rebuild; unavailable prices, orders, payments and accounts must be disclosed rather than simulated.
+- Serve customer photographs through committed Lovable asset pointers; this keeps uploaded binaries out of the repository.
+- Keep shopping selections in React context for this preview; no data persistence or production order submission is implemented.
